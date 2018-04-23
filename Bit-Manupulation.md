@@ -5,11 +5,11 @@ Calculate Number of 1's in binary representation of number :-
    Algorithm :-
 
     int count_one (int n)
+    {
+        while( n )
         {
-            while( n )
-            {
-            n = n&(n-1);
-               count++;
-            }
-            return count;
+         n = n&(n-1);
+         count++;
+         }
+         return count;
     }
