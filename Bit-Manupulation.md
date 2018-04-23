@@ -15,6 +15,7 @@ Calculate Number of 1's in binary representation of number :-
     }
 
 Let's have example :-
+
 n = 14 (1110)
 n-1 = 13 (1101)
 n=n&(n-1) =(1110)&(1101) =1100 
