@@ -9,7 +9,7 @@ Calculate Number of 1's in binary representation of number :-
             while( n )
             {
             n = n&(n-1);
-               `count++;`
+               count++;
             }
             return count;
     }`
