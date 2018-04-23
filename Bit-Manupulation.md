@@ -4,7 +4,7 @@ Bit Manupulation Notes:-
 Calculate Number of 1's in binary representation of number :-
    Algorithm :-
 
-    `int count_one (int n)
+    int count_one (int n)
         {
             while( n )
             {
@@ -12,4 +12,4 @@ Calculate Number of 1's in binary representation of number :-
                count++;
             }
             return count;
-    }`
+    }
