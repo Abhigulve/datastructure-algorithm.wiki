@@ -37,5 +37,8 @@ with 3 iterations we are done
 
 complexity is o(k) i.e. k is number of ones in binary
 
-### Get The right most 
+### Get The right most set Bit:- 
+
+X^(x&(x-1))
+
 
