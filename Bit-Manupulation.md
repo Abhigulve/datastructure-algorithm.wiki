@@ -39,9 +39,9 @@ complexity is o(k) i.e. k is number of ones in binary
 
 ### Get The right most set Bit:- 
 
-  X^(x&(x-1))
+  X^ ( x &( x-1 ))
 
-   x = 10 = (1010)2 ` x & (x-1) = (1010)2 & (1001)2 = (1000)2
+   x = 10 = (1010)2 x & (x-1) = (1010)2 & (1001)2 = (1000)2
 
    x ^ (x & (x-1)) = (1010)2 ^ (1000)2 = (0010)2
 
